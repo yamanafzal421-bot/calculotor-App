@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        
+        <h1>Calculator App</h1>
+        <div class="getset">
+        <input type="text" id="input">
+         </div>
+
+        <div class="tablevalue">
+        <table >
+            <tr>
+                <td onclick="allClear('Ac')">Ac</td>
+                <td onclick="clearone('c')">c</td>
+                <td>00</td>
+                <td onclick="inputvalue('/')">/</td>
+            </tr>
+
+            <tr>
+                <td onclick="inputvalue(7)">7</td>
+                <td onclick="inputvalue(8)">8</td>
+                <td onclick="inputvalue(9)">9</td>
+                <td onclick="inputvalue('*')">*</td>
+            </tr>
+
+
+            <tr>
+                <td onclick="inputvalue(4)">4</td>
+                <td onclick="inputvalue(5)">5</td>
+                <td onclick="inputvalue(6)">6</td>
+                <td onclick="inputvalue('-')">-</td>
+            </tr>
+
+
+            <tr>
+                <td onclick="inputvalue(1)">1</td>
+                <td onclick="inputvalue(2)">2</td>
+                <td onclick="inputvalue(3)">3</td>
+                <td onclick="inputvalue('+')">+</td>
+            </tr>
+
+
+              <tr>
+                <td colspan="2" onclick="inputvalue(0)">0</td>
+                <td onclick="inputvalue('.')">.</td>
+                <td onclick="equal('=')">=</td>
+            </tr>
+        </table>
+        </div>
+
+    </div>
+
+</body>
+<script src="app.js"></script>
+
+</html>

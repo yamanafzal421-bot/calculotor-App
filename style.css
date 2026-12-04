@@ -1,0 +1,291 @@
+
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #123b65, transparent 40%),
+        radial-gradient(circle at 80% 80%, #32145c, transparent 40%),
+        linear-gradient(135deg, #050810, #101827, #090d19);
+}
+
+/* =========================
+   CALCULATOR BODY
+========================= */
+
+.container {
+    width: 390px;
+    max-width: 100%;
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background: linear-gradient(
+        145deg,
+        #26364a,
+        #101923,
+        #080e17
+    );
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+        15px 15px 35px rgba(0,0,0,0.7),
+        -5px -5px 20px rgba(255,255,255,0.06),
+        0 0 35px rgba(0,183,255,0.12);
+
+    transform: perspective(1000px) rotateX(2deg);
+    transition: 0.4s ease;
+}
+
+/* Calculator Heading */
+
+.container h1 {
+    text-align: center;
+    color: #ffffff;
+
+    font-size: 27px;
+    letter-spacing: 2px;
+
+    padding: 10px 0 22px;
+
+    text-shadow:
+        0 0 5px #00d9ff,
+        0 0 15px #008cff,
+        0 0 25px #0066ff;
+}
+
+/* =========================
+   DISPLAY SCREEN
+========================= */
+
+.getset {
+    padding-bottom: 25px;
+}
+
+.container input {
+    width: 100%;
+    height: 75px;
+
+    border: 2px solid #263b50;
+    outline: none;
+    border-radius: 14px;
+
+    padding: 10px 15px;
+
+    background: linear-gradient(
+        145deg,
+        #050a12,
+        #111c2a
+    );
+
+    color: #00ffcc;
+
+    font-size: 30px;
+    font-weight: bold;
+    text-align: right;
+
+    box-shadow:
+        inset 5px 5px 12px rgba(0,0,0,0.8),
+        inset -3px -3px 8px rgba(255,255,255,0.04),
+        0 0 15px rgba(0,255,255,0.12);
+
+    text-shadow: 0 0 12px #00ffcc;
+
+    transition: 0.3s ease;
+}
+
+.container input:focus {
+    border-color: #00d9ff;
+
+    box-shadow:
+        inset 3px 3px 8px #000,
+        0 0 15px #00d9ff,
+        0 0 30px rgba(0,217,255,0.2);
+}
+
+/* =========================
+   BUTTON TABLE
+========================= */
+
+.tablevalue table {
+    width: 100%;
+    border-spacing: 10px;
+    text-align: center;
+    table-layout: fixed;
+}
+
+.tablevalue td {
+    height: 65px;
+
+    border-radius: 13px;
+
+    background: linear-gradient(
+        145deg,
+        #29394b,
+        #131e2c
+    );
+
+    color: #ffffff;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    cursor: pointer;
+    user-select: none;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+        5px 5px 10px rgba(0,0,0,0.6),
+        -3px -3px 8px rgba(255,255,255,0.04);
+
+    transition: all 0.2s ease;
+}
+
+/* Number Button Press */
+
+.tablevalue td:active {
+    transform: translateY(5px) scale(0.96);
+
+    box-shadow:
+        inset 4px 4px 8px rgba(0,0,0,0.7);
+}
+
+/* Number Hover */
+
+.tablevalue td:hover {
+    background: linear-gradient(
+        145deg,
+        #344b63,
+        #1c3047
+    );
+
+    color: #00eaff;
+
+    box-shadow:
+        0 0 12px rgba(0,217,255,0.3),
+        5px 5px 10px rgba(0,0,0,0.5);
+}
+
+/* =========================
+   OPERATOR BUTTONS
+========================= */
+
+.tablevalue td:nth-child(4) {
+    background: linear-gradient(
+        145deg,
+        #2563eb,
+        #142c73
+    );
+
+    color: white;
+}
+
+.tablevalue td:nth-child(4):hover {
+    background: linear-gradient(
+        145deg,
+        #3b82f6,
+        #1d4ed8
+    );
+
+    box-shadow: 0 0 15px #2563eb;
+}
+
+/* AC and C Buttons */
+
+.tablevalue tr:first-child td:nth-child(1),
+.tablevalue tr:first-child td:nth-child(2) {
+    background: linear-gradient(
+        145deg,
+        #dc3545,
+        #781c2b
+    );
+
+    color: white;
+}
+
+.tablevalue tr:first-child td:nth-child(1):hover,
+.tablevalue tr:first-child td:nth-child(2):hover {
+    background: #ef4444;
+    box-shadow: 0 0 15px #ef4444;
+}
+
+/* Equal Button */
+
+.tablevalue tr:last-child td:last-child {
+    background: linear-gradient(
+        145deg,
+        #00d084,
+        #087b57
+    );
+
+    color: white;
+
+    box-shadow:
+        0 5px 12px rgba(0,255,150,0.15),
+        4px 4px 10px rgba(0,0,0,0.5);
+}
+
+.tablevalue tr:last-child td:last-child:hover {
+    background: linear-gradient(
+        145deg,
+        #00ff9d,
+        #00a86b
+    );
+
+    color: #062c20;
+
+    box-shadow: 0 0 20px #00ff9d;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 450px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    .container h1 {
+        font-size: 23px;
+    }
+
+    .container input {
+        height: 65px;
+        font-size: 25px;
+    }
+
+    .tablevalue table {
+        border-spacing: 7px;
+    }
+
+    .tablevalue td {
+        height: 58px;
+        font-size: 20px;
+        padding: 10px;
+    }
+}
